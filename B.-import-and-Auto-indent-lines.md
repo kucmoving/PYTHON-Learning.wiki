@@ -3,4 +3,4 @@
 
 
 2. highlight(day17)
-Pycharm > auto-indent lines ,在斷行後按ENTER
+- Pycharm > auto-indent lines ,在斷行後按ENTER
