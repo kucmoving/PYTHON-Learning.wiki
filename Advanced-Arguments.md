@@ -1,4 +1,4 @@
-1. Arguments with Default Values # 可以只放入一個argument **kwargs
+1. Arguments with Default Values # 可以只放入一個argument
 - def my_function(a=1, b=2, c=3):
 - do a
 - do b
