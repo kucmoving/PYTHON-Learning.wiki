@@ -5,7 +5,7 @@
 - do c
 - my_function(b=5)
 
-2. Unlimited Arguments *args (可以加入更多, 但要放入相應INPUT)
+2. Unlimited Arguments *args (can accept any argument)
 - def add(*args):
 - fro n in args:
 - print(n)
