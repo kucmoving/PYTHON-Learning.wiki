@@ -16,8 +16,15 @@
 - return n1 + n2
 - add(n1=5, n2=3)
 
-3. Unlimited Argument *kwargs (can accept any input)input 會變成字典, key and value
+3. Unlimited Argument *kwargs 可以放入大量INPUT, 但INPUT會變成KEY 及VALUE的字典
 - def calculate(**kwargs):
-- print(kwargs
+- print(kwargs)
+- for key, value in kwargs.item():
+- print(key)
+- print(value)
+
+3.1 example例子
+- def calculate(**kwargs):
+- print(kwargs)
 - calculate(add=3, multiply=5)
 - 結果{'add': 3, 'multiply': 5}
