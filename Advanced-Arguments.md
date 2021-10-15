@@ -10,7 +10,8 @@
 - fro n in args:
 - print(n)
 - add(n1=5, n2=3)
-2.1 example
+
+2.1. example
 - def add(n1, n2):
 - return n1 + n2
 - add(n1=5, n2=3)
