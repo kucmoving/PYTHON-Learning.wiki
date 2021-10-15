@@ -15,3 +15,9 @@
 - def add(n1, n2):
 - return n1 + n2
 - add(n1=5, n2=3)
+
+3. Unlimited Argument *kwargs (can accept any input)input 會變成字典, key and value
+- def calculate(**kwargs):
+- print(kwargs
+- calculate(add=3, multiply=5)
+- 結果{'add': 3, 'multiply': 5}
