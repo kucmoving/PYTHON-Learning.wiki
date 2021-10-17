@@ -9,3 +9,6 @@
 - %B December
 - %m 12 (12月)
 - %y 18 (18年)
+
+- example:print(today.strftime("%Y%m%d"))
+- https://www.w3schools.com/php/func_date_strftime.asp
